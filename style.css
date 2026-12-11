@@ -1,16 +1,26 @@
 p {
-    color: rebeccapurple;
+  color: black;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 #top-menu-bar {
   text-align: center;
   background-color: #334455;
   color: #fff;
+  padding-right: 30px;
 }
+
 #top-menu-bar li {
   display: inline;
   margin: 0;
   padding: 0;
+
 }
 
 #top-menu-bar a {
@@ -26,4 +36,236 @@ p {
 #top-menu-bar a:hover {
   color: #334455;
   background: #fff;
+}
+
+#header-wrapper {
+  background-color: #334455;
+  height: 90px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#page-title {
+  color: #fff;
+  text-align: left;
+  padding-top: 30px;
+  padding-left: 30px;
+  font-family: "Lato", sans-serif;
+  padding-bottom: 30px;
+}
+
+a {
+  font-family: "Lato", sans-serif;
+}
+
+#profile-summary {
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  flex: 0 0 240px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+#content {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  padding: 10px 20px 12px;
+  box-sizing: border-box;
+}
+
+#profile-picture {
+  width: 120px;
+  height: 150px;
+  overflow: hidden;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+#profile-picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  display: block;
+}
+
+#profile-summary hr {
+  width: 70%;
+  margin: 16px 0 0;
+  border: 0;
+  border-top: 1px solid #b8b8b8;
+}
+
+#profile-description {
+  text-align: left;
+  line-height: 1.5;
+  color: black;
+  font-size: 10px;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-family: "Lato", sans-serif;
+}
+
+#profile-title {
+  font-size: 10px;
+  font-weight: bold;
+  font-family: "Lato", sans-serif;
+  color: #1F3A5F;
+}
+
+.personal-detail {
+  color: black;
+  text-align: left;
+  align-self: stretch;
+  margin: 4px 10px;
+  font-size: 10px;
+  line-height: 1.4;
+  font-family: "Lato", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.personal-detail a,
+.personal-detail a:visited {
+  color: #1F3A5F;
+  text-decoration: none;
+}
+
+.personal-detail a:hover,
+.personal-detail a:focus-visible {
+  color: #334455;
+  text-decoration: underline;
+}
+
+.profile-details {
+  flex: 1;
+  min-width: 0;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.profile-details h2 {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  #content {
+    flex-direction: column;
+  }
+
+  #profile-summary {
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profile-details h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #1F3A5F;
+  font-family: "Lato", sans-serif;
+}
+
+#details-hr {
+  width: 100%;
+  margin: 16px 0 0;
+  border: 0;
+  border-top: 1px solid #b8b8b8;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.skills ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 20px;
+}
+
+.skills li {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+
+}
+
+.skills-content {
+  display: none;
+}
+
+.home-content p {
+   font-family: "Lato", sans-serif;
+}
+
+.home-content h4 {
+  font-family: "Lato", sans-serif;
+}
+
+.home-content {
+  display: none;
+}
+
+.work-experience h4 {
+  font-family: "Lato", sans-serif;
+  font-size: 20px;
+}
+
+#work-company {
+  font-family: "Lato", sans-serif;
+  color: grey;
+}
+
+.work-experience p {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+}
+
+.work-history-content {
+  display: none;
+}
+.work-experience ul,
+.education-experience ul,
+.home-content ul {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#education-institution {
+  font-family: "Lato", sans-serif;
+  color: grey;
+}
+
+.education-experience h4 {
+  font-family: "Lato", sans-serif;
+  font-size: 20px;
+}
+
+
+
+.education-experience p {
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
 }

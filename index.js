@@ -1,27 +1,38 @@
-var homeButton = document.getElementById('home')
-var motto = document.getElementById('motto');
+var homeButton = document.getElementById('home');
+var workButton = document.getElementById('work');
+var skillsButton = document.getElementById('skills');
+var educationButton = document.getElementById('education');
 
-homeButton.innerHTML = 'Hello Modificat'
-motto.innerHTML = 'Hello <strong>World</strong>!';
-motto.style.color = "red"
-motto.style.fontSize = "30px"
+var homeContent = document.querySelector('.home-content');
+var workContent = document.querySelector('.work-history-content');
+var skillsContent = document.querySelector('.skills-content');
+var educationContent = document.querySelector('.education-content');
 
-// motto.onclick = function() {
-//     alert("You cliked on motto!");
+homeButton.addEventListener('click', function() {
+    homeContent.style.display = 'block';
+    workContent.style.display = 'none';
+    skillsContent.style.display = 'none';
+    educationContent.style.display = 'none';
+});
 
-// }
+workButton.addEventListener('click', function() {
+    homeContent.style.display = 'none';
+    workContent.style.display = 'block';
+    skillsContent.style.display = 'none';
+    educationContent.style.display = 'none';
+});
 
-// motto.onclick = function(){
-//     var h2 = document.getElementsByTagName("h2")
-//     h2[0].style.color = "red";
-// }
+skillsButton.addEventListener('click', function() {
+    homeContent.style.display = 'none';
+    workContent.style.display = 'none';
+    skillsContent.style.display = 'block';
+    educationContent.style.display = 'none';
+});
 
-motto.addEventListener("click", function(){
-    console.warn("Motto clicked!");
-    motto.style.color = "blue";
-})
+educationButton.addEventListener('click', function() {
+    homeContent.style.display = 'none';
+    workContent.style.display = 'none';
+    skillsContent.style.display = 'none';
+    educationContent.style.display = 'block';
+});
 
-motto.addEventListener("click", function(){
-     var h2 = document.getElementsByTagName("h2")
-     h2[0].style.color = "green";
-})
